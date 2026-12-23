@@ -1,6 +1,8 @@
 # BloxNG-AutoFarm
 
-BloxNG-AutoFarm is an independent Roblox driving autopilot script by [aopaladay](https://github.com/aopaladay).
+BloxNG-AutoFarm is an independent Roblox driving automation script for Crash Crash by [aopaladay](https://github.com/aopaladay).
+
+The published obfuscated build has not yet been matched against its readable development source. Detailed published capabilities remain unverified.
 
 Newer driving improvements are under development.
 
